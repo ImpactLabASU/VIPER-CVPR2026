@@ -1,6 +1,6 @@
 # VIPER: Video-Informed PDE Extraction and Recovery
 
-**CVPR 2026 Workshop on Women in Computer Vision (WiCV)**
+**CVPR 2026 Workshop on Women in Computer Vision (WiCV) - Best Paper Award**
 
 
 > **VIPER** recovers sparse PDE coefficients directly from RGB video of spatiotemporal dynamics — no direct field measurements required.
